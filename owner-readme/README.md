@@ -1,3 +1,3 @@
-# Owner & Project Purpose
+# HTML and CSS Projects
 
-This repository (HTML-and-CSS-Projects) is used for my college course assignments and hands-on practice with HTML and CSS.
+This repository contains my college course projects for learning and practicing HTML and CSS. 
