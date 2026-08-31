@@ -1,0 +1,57 @@
+  body {
+    background-color: rgb(255, 255, 255);
+  }
+
+   .card-img-top {
+    height: 200px;
+    object-fit: cover;
+     border: 2px solid rgb(193, 188, 188);
+
+  }
+  
+  .textai {
+    text-align: center;
+    color: black;
+    position: relative;
+    z-index: 1;
+    
+
+}
+
+  .imageai {
+    transition: transform 0.3s;  
+    border: 20px solid rgb(177, 176, 176);
+    position: relative; 
+    z-index: 1;
+
+    
+
+  }
+  
+  .imageai:hover {
+    transform: scale(1.1); 
+     z-index: 10;             /* jumps above the title when zoomed */      
+  }
+  
+.footertext{
+    color: black;
+         border: 2px solid rgb(193, 188, 188);
+         background-color: rgb(230, 230, 230);
+
+}
+
+ .car {
+    display: inline-block;   
+    width: 200px;
+  }
+  
+  @keyframes race {
+    0%   { transform: translateX(0); }
+    50%  { transform: translateX(1000px); }
+    100% { transform: translateX(0); }
+  }
+  
+  .car:hover {
+    animation: race 4s;
+  }
+  

@@ -1,18 +1,48 @@
 <!DOCTYPE html>
-  <html ="en">
- <title> Reservation </title>  
+<html lang="en">
+<head>
+<title> Reservation </title>
 
-  <head>
-  </head>
-  
-  <body>
-    <!-- Nav bar -->
-  <nav>
-	<a href="index.html"> Home </a> |
-	<a href="gallery.html"> Gallery </a> |
-	<a href="reservation.html"> Reservations </a> |
+<!-- Required meta tags -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
+<!-- Bootstrap CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+
+<!-- MY CSS Style -->
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Nav bar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark ">
+<a class="navbar-brand" href="#">
+<img src="images/icon.ico" width="50" height="50" alt="">
+</a>
+<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav">
+<li class="nav-item active">
+<a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="gallery.html">Cars</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="reservation.html">Reservations</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="Location.html">Location</a>
+</li>
+</ul>
+</div>
 </nav>
+<<<<<<< Updated upstream
       <!-- END Nav bar -->
       
       <!-- Home Page -->
@@ -48,29 +78,207 @@ Payment Method: <input type="text" name="paymentmethod"><br><br>
 <p> Paymnents in cash will receive a discount of 10% </p>
 <p> Deposits and Transfers are not accepted </p>
 </details>
+=======
+>>>>>>> Stashed changes
 
 
 
+<!-- END Nav bar -->
+
+<!-- Page header -->
+
+<main>
+
+<div class="jumbotron jumbotron-fluid ">
+<div class="container">
+<img class="car" src="images/car.png" alt="car">
+<h1 class="display-6 ">Let's get you sorted!</h1>
+<p class="lead">Please complete the form and our sales team will getting in touch with you asap!</p>
+</div>
+</div>
 
 
-<br><br>
-<input type="submit" value="Submit"> 	<a href="terms-conditions.html"> Terms and Conditions </a> 
 
-<br><br>
+<!-- Form-->
+
+<div class="container my-5">
+<form>
+
+<div class="form-group row">
+<label for="nameuser" class="col-sm-2 col-form-label">Name</label>
+<div class="col-sm-10">
+<input type="text" name="name" class="form-control" id="nameuser" placeholder="Name">
+</div>
+</div>
+
+<div class="form-group row">
+<label for="phoneuser" class="col-sm-2 col-form-label">Phone</label>
+<div class="col-sm-10">
+<input type="text" name="phone" class="form-control" id="phoneuser" placeholder="Phone">
+</div>
+</div>
+
+<div class="form-group row">
+<label for="inputEmail3" class="col-sm-2 col-form-label">Email</label>
+<div class="col-sm-10">
+<input type="email" class="form-control" id="inputEmail3" placeholder="Email">
+</div>
+</div>
+
+
+
+<div class="form-group row">
+<label for="city" class="col-sm-2 col-form-label">City</label>
+<div class="col-sm-4">
+<input type="text" class="form-control" id="city" placeholder="City">
+</div>
+<label for="province" class="col-sm-1 col-form-label">Province</label>
+<div class="col-sm-2">
+<input type="text" class="form-control" id="province" placeholder="Province">
+</div>
+<label for="eircode" class="col-sm-1 col-form-label">Eircode</label>
+<div class="col-sm-2">
+<input type="text" class="form-control" id="eircode" placeholder="Eircode">
+</div>
+</div>
+
+<fieldset class="form-group">
+<div class="row">
+<legend class="col-form-label col-sm-2 pt-0">Car Group</legend>
+<div class="col-sm-10">
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="carGroup" id="carEconomic" value="economic">
+<label class="form-check-label" for="carEconomic">Economic</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="carGroup" id="carExecutive" value="executive">
+<label class="form-check-label" for="carExecutive">Executive</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="carGroup" id="carAdventure" value="adventure">
+<label class="form-check-label" for="carAdventure">Adventure</label>
+</div>
+</div>
+</div>
+</fieldset>
+
+<fieldset class="form-group">
+<div class="row">
+<legend class="col-form-label col-sm-2 pt-0">Car Number</legend>
+<div class="col-sm-10">
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="carNumber" id="carNum1" value="1">
+<label class="form-check-label" for="carNum1">1</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="carNumber" id="carNum2" value="2">
+<label class="form-check-label" for="carNum2">2</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="carNumber" id="carNum3" value="3">
+<label class="form-check-label" for="carNum3">3</label>
+</div>
+</div>
+</div>
+</fieldset>
+
+<fieldset class="form-group">
+<div class="row">
+<legend class="col-form-label col-sm-2 pt-0">Insurance Type</legend>
+<div class="col-sm-10">
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="insurance" id="insTPFT" value="tpft">
+<label class="form-check-label" for="insTPFT">Third-Party, Fire, and Theft (TPFT)</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="insurance" id="insTPO" value="tpo">
+<label class="form-check-label" for="insTPO">Third-Party (TPO)</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="insurance" id="insFull" value="full">
+<label class="form-check-label" for="insFull">Fully Comprehensive</label>
+</div>
+</div>
+</div>
+</fieldset>
+
+<fieldset class="form-group">
+<div class="row">
+<legend class="col-form-label col-sm-2 pt-0">Payment Type</legend>
+<div class="col-sm-10">
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="payment" id="payCard" value="card">
+<label class="form-check-label" for="payCard">Card</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="payment" id="payCash" value="cash">
+<label class="form-check-label" for="payCash">Cash</label>
+</div>
+<p class="mt-2"><small>Card payments will be charged an extra fee of 15%. Payments in cash will receive a discount of 10%. Deposits and transfers are not accepted.</small></p>
+</div>
+</div>
+</fieldset>
+
+<div class="form-group row">
+<div class="col-sm-2"></div>
+<div class="col-sm-10">
+<div class="form-check">
+<input class="form-check-input" type="checkbox" id="gridCheck1">
+<label class="form-check-label" for="gridCheck1">
+Sign Up for Our Promotion Newsletter
+</label>
+</div>
+</div>
+</div>
+
+<div class="form-group row">
+<div class="col-sm-2"></div>
+<div class="col-sm-10">
+<button type="submit" class="btn btn-primary">Submit</button>
+</div>
+</div>
+
 </form>
+</div>
 
-     <br><br>
-    </main>
-    
-          <!-- End Home -->
+<br><br>
+</main>
 
-    
-  
-  
-    <!-- Footer -->
-		<footer> Eddie's Auto Rentals © | 2026 </footer>
-  
-  </body>
-  
-  </html>
-  
+<!-- End Home -->
+
+
+
+
+
+<!-- Footer -->
+<div class="containers my-5 nav nav-inline justify-content-center footertext" >
+<ul class="nav nav-inline">
+
+<li class="nav-item">
+    <small><a class="nav-link "> 083 xxxx xxx  </a></small>  
+</li>
+<li class="nav-item">
+    <small><a class="nav-link active  " href=>eddiesrentals@contact.com</a></small>
+</li>
+<li class="nav-item">
+    <small><a class="nav-link ">&copy; 2026 Eddie's Car Rentals </a></small>
+</li>
+
+
+</li> 
+
+</ul>
+
+
+</div>
+
+<!-- jQuery first, then Popper.js, then Bootstrap JS -->
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.3/dist/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+
+
+
+</body>
+
+</html>
