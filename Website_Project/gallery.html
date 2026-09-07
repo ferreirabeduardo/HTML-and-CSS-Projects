@@ -16,6 +16,49 @@
 
 <link rel="stylesheet" href="css/style.css">
 
+<!-- Lightbox styles -->
+<style>
+.mySlides { display: none; }
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  padding-top: 60px;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  overflow: auto;
+  background-color: black;
+}
+.modal-content {
+  position: relative;
+  background-color: #fefefe;
+  margin: auto; padding: 0;
+  width: 80%; max-width: 900px;
+}
+.close {
+  color: white; position: absolute;
+  top: 10px; right: 25px;
+  font-size: 35px; font-weight: bold; cursor: pointer;
+}
+.close:hover { color: #999; }
+.prev, .next {
+  cursor: pointer; position: absolute;
+  top: 50%; width: auto; padding: 16px;
+  margin-top: -50px; color: white;
+  font-weight: bold; font-size: 20px;
+  transition: 0.6s ease; user-select: none;
+}
+.next { right: 0; }
+.prev:hover, .next:hover { background-color: rgba(0,0,0,0.8); }
+.numbertext { color: #f2f2f2; font-size: 12px; padding: 8px 12px; position: absolute; top: 0; }
+.caption-container { text-align: center; background-color: black; padding: 2px 16px; color: white; }
+.demo { opacity: 0.6; cursor: pointer; }
+.active, .demo:hover { opacity: 1; }
+</style>
+
+<!-- Lightbox JavaScript -->
+<script src="JS/one_page_website.js" defer></script>
+
 </head>
 
 <body>
@@ -67,7 +110,7 @@
 
 <div class="card-group my-5">
 <div class="card">
-<img class="card-img1-top" src="images/economic1.png" alt="Card image cap">
+<img class="card-img1-top" src="images/economic1.png" alt="Economic M1" style="cursor:pointer" onclick="openModal();currentSlide(1)">
 <div class="card-body">
 <h5 class="card-title">Economic M1</h5>
 <p class="card-text">Compact and fuel efficient, the M1 is perfect for city driving and tight parking spaces. Features air conditioning, Bluetooth connectivity and great mileage for everyday commutes.</p>
@@ -80,7 +123,7 @@
 </div>
 </div>
 <div class="card">
-<img class="card-img1-top" src="images/economic2.png" alt="Card image cap">
+<img class="card-img1-top" src="images/economic2.png" alt="Economic M2" style="cursor:pointer" onclick="openModal();currentSlide(2)">
 <div class="card-body">
 <h5 class="card-title">Economic M2</h5>
 <p class="card-text">A step up in comfort, the M2 offers extra legroom and a smoother ride on longer journeys. Ideal for small families or weekend getaways with low running costs.</p>
@@ -92,7 +135,7 @@
 </div>
 </div>
 <div class="card">
-<img class="card-img1-top" src="images/economic3.png" alt="Card image cap">
+<img class="card-img1-top" src="images/economic3.png" alt="Economic M3" style="cursor:pointer" onclick="openModal();currentSlide(3)">
 <div class="card-body">
 <h5 class="card-title">Economic M3</h5>
 <p class="card-text">Our most spacious economy option, the M3 combines a larger boot with excellent fuel economy. Great for budget travellers who need a bit more room without the premium price.</p>
@@ -112,7 +155,7 @@
 
 <div class="card-group my-5">
 <div class="card">
-<img class="card-img1-top" src="images/exec1.png" alt="Card image cap">
+<img class="card-img1-top" src="images/exec1.png" alt="Executive E1" style="cursor:pointer" onclick="openModal();currentSlide(4)">
 <div class="card-body">
 <h5 class="card-title">Executive E1</h5>
 <p class="card-text">Sleek and sophisticated, the E1 sedan delivers a smooth automatic ride with leather seats, climate control and a premium sound system for business or pleasure.</p>
@@ -124,7 +167,7 @@
 </div>
 </div>
 <div class="card">
-<img class="card-img1-top" src="images/exec2.png" alt="Card image cap">
+<img class="card-img1-top" src="images/exec2.png" alt="Executive E2" style="cursor:pointer" onclick="openModal();currentSlide(5)">
 <div class="card-body">
 <h5 class="card-title">Executive E2</h5>
 <p class="card-text">The E2 combines elegance with power. Equipped with cruise control, heated seats and advanced safety features, it is the perfect choice for long distance comfort.</p>
@@ -136,7 +179,7 @@
 </div>
 </div>
 <div class="card">
-<img class="card-img1-top" src="images/exec3.png" alt="Card image cap">
+<img class="card-img1-top" src="images/exec3.png" alt="Executive E3" style="cursor:pointer" onclick="openModal();currentSlide(6)">
 <div class="card-body">
 <h5 class="card-title">Executive E3</h5>
 <p class="card-text">Our flagship executive model, the E3 offers a spacious cabin with panoramic sunroof, touchscreen navigation and a turbocharged engine for those who demand the best.</p>
@@ -157,7 +200,7 @@
 
 <div class="card-group">
 <div class="card">
-<img class="card-img1-top" src="images/adventure1.png" alt="Card image cap">
+<img class="card-img1-top" src="images/adventure1.png" alt="Adventure A1" style="cursor:pointer" onclick="openModal();currentSlide(7)">
 <div class="card-body">
 <h5 class="card-title">Adventure A1</h5>
 <p class="card-text">Built for the outdoors, the A1 4x4 tackles rough terrain with ease. Roof rails, all-terrain tyres and a rugged build make it ideal for camping trips and mountain trails.</p>
@@ -169,7 +212,7 @@
 </div>
 </div>
 <div class="card">
-<img class="card-img1-top" src="images/adventure2.png" alt="Card image cap">
+<img class="card-img1-top" src="images/adventure2.png" alt="Adventure A2" style="cursor:pointer" onclick="openModal();currentSlide(8)">
 <div class="card-body">
 <h5 class="card-title">Adventure A2</h5>
 <p class="card-text">The A2 offers seven seats and generous cargo space, perfect for group adventures. Four wheel drive and elevated ground clearance keep you going wherever the road ends.</p>
@@ -181,7 +224,7 @@
 </div>
 </div>
 <div class="card">
-<img class="card-img1-top" src="images/adventure3.png" alt="Card image cap">
+<img class="card-img1-top" src="images/adventure3.png" alt="Adventure A3" style="cursor:pointer" onclick="openModal();currentSlide(9)">
 <div class="card-body">
 <h5 class="card-title">Adventure A3</h5>
 <p class="card-text">Our toughest off-roader, the A3 features a powerful diesel engine, hill descent control and a towing package. The ultimate companion for serious expeditions and towing trailers.</p>
@@ -197,6 +240,38 @@
 
 
 
+
+<!-- Lightbox modal -->
+<div id="myModal" class="modal">
+<span class="close" onclick="closeModal()">&times;</span>
+<div class="modal-content">
+
+<div class="mySlides"><div class="numbertext">1 / 9</div><img src="images/economic1.png" style="width:100%"></div>
+<div class="mySlides"><div class="numbertext">2 / 9</div><img src="images/economic2.png" style="width:100%"></div>
+<div class="mySlides"><div class="numbertext">3 / 9</div><img src="images/economic3.png" style="width:100%"></div>
+<div class="mySlides"><div class="numbertext">4 / 9</div><img src="images/exec1.png" style="width:100%"></div>
+<div class="mySlides"><div class="numbertext">5 / 9</div><img src="images/exec2.png" style="width:100%"></div>
+<div class="mySlides"><div class="numbertext">6 / 9</div><img src="images/exec3.png" style="width:100%"></div>
+<div class="mySlides"><div class="numbertext">7 / 9</div><img src="images/adventure1.png" style="width:100%"></div>
+<div class="mySlides"><div class="numbertext">8 / 9</div><img src="images/adventure2.png" style="width:100%"></div>
+<div class="mySlides"><div class="numbertext">9 / 9</div><img src="images/adventure3.png" style="width:100%"></div>
+
+<a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+<a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+<div class="caption-container"><p id="caption"></p></div>
+
+<img class="demo" src="images/economic1.png" width="70" onclick="currentSlide(1)" alt="Economic M1">
+<img class="demo" src="images/economic2.png" width="70" onclick="currentSlide(2)" alt="Economic M2">
+<img class="demo" src="images/economic3.png" width="70" onclick="currentSlide(3)" alt="Economic M3">
+<img class="demo" src="images/exec1.png" width="70" onclick="currentSlide(4)" alt="Executive E1">
+<img class="demo" src="images/exec2.png" width="70" onclick="currentSlide(5)" alt="Executive E2">
+<img class="demo" src="images/exec3.png" width="70" onclick="currentSlide(6)" alt="Executive E3">
+<img class="demo" src="images/adventure1.png" width="70" onclick="currentSlide(7)" alt="Adventure A1">
+<img class="demo" src="images/adventure2.png" width="70" onclick="currentSlide(8)" alt="Adventure A2">
+<img class="demo" src="images/adventure3.png" width="70" onclick="currentSlide(9)" alt="Adventure A3">
+</div>
+</div>
 
 </main>
 
