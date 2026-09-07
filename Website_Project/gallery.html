@@ -52,8 +52,9 @@
 .prev:hover, .next:hover { background-color: rgba(0,0,0,0.8); }
 .numbertext { color: #f2f2f2; font-size: 12px; padding: 8px 12px; position: absolute; top: 0; }
 .caption-container { text-align: center; background-color: black; padding: 2px 16px; color: white; }
-.demo { opacity: 0.6; cursor: pointer; display: inline-block; width: 70px; margin: 4px; }
+.demo { opacity: 0.6; cursor: pointer; display: inline-block !important; width: 70px !important; margin: 4px; }
 .active, .demo:hover { opacity: 1; }
+.thumb-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 8px; }
 </style>
 
 <!-- Lightbox JavaScript -->
@@ -261,6 +262,7 @@
 
 <div class="caption-container"><p id="caption"></p></div>
 
+<div class="thumb-row">
 <img class="demo" src="images/economic1.png" width="70" onclick="currentSlide(1)" alt="Economic M1">
 <img class="demo" src="images/economic2.png" width="70" onclick="currentSlide(2)" alt="Economic M2">
 <img class="demo" src="images/economic3.png" width="70" onclick="currentSlide(3)" alt="Economic M3">
@@ -270,7 +272,7 @@
 <img class="demo" src="images/adventure1.png" width="70" onclick="currentSlide(7)" alt="Adventure A1">
 <img class="demo" src="images/adventure2.png" width="70" onclick="currentSlide(8)" alt="Adventure A2">
 <img class="demo" src="images/adventure3.png" width="70" onclick="currentSlide(9)" alt="Adventure A3">
-</div>
+</div></div>
 </div>
 
 </main>
